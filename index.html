@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farid Mammadov | Engineer</title>
+  <meta name="description" content="Farid Mammadov, engineer in Chemnitz, Germany. Backend systems, knowledge graphs and AI-powered products.">
+  <meta name="theme-color" content="#0b0d12">
+  <meta property="og:title" content="Farid Mammadov | Engineer">
+  <meta property="og:description" content="Backend systems, knowledge graphs and AI products. Projects and contact.">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="fonts/BricolageGrotesque-Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Runs before first paint: decide whether the intro plays, so nothing flashes.
+    (function () {
+      var h = document.documentElement;
+      h.classList.add("js");
+      try {
+        var seen = sessionStorage.getItem("fm.intro2");
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (seen || reduced) h.classList.add("no-intro");
+      } catch (e) { h.classList.add("no-intro"); }
+    })();
+  </script>
+</head>
+<body>
+
+<div class="intro" id="intro" aria-hidden="true"><canvas id="intro-canvas"></canvas></div>
+<canvas class="net" id="net" aria-hidden="true"></canvas>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Farid Mammadov, back to top">Farid Mammadov</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <figure class="portrait hero-reveal" style="--d:0">
+      <span class="portrait-fallback" aria-hidden="true">FM</span>
+      <img src="assets/farid.webp" alt="Portrait of Farid Mammadov" width="520" height="640" onerror="this.remove()">
+    </figure>
+
+    <div class="hero-text">
+      <p class="role hero-reveal" style="--d:1">Engineer</p>
+      <h1 class="hero-reveal" style="--d:2">Farid Mammadov</h1>
+      <p class="lede hero-reveal" style="--d:3">I build backend systems and AI-powered products. I built a quality platform for the knowledge graphs of three European universities, and I co-founded a startup that turns spoken process descriptions into diagrams.</p>
+      <div class="actions hero-reveal" style="--d:5">
+        <a class="btn" href="mailto:faridlmmdv@gmail.com">Email me</a>
+        <a class="link" href="https://github.com/faridmmdv" target="_blank" rel="noopener">GitHub</a>
+        <a class="link" href="https://www.linkedin.com/in/fmammadov26" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects" aria-labelledby="projects-h">
+    <div class="sec-head">
+      <h2 id="projects-h">Projects</h2>
+      <p>Six things I built. Click a name to see what it does.</p>
+    </div>
+
+    <div class="plist" id="plist">
+      <div class="spine" aria-hidden="true"><div class="spine-fill" id="spine-fill"></div></div>
+
+      <article class="proj">
+        <h3><button class="proj-btn" type="button" aria-expanded="false" aria-controls="p-across">
+          <span class="proj-name"><span>ACROSS Quality Platform</span></span>
+          <span class="proj-kind">Quality checks for university knowledge graphs</span>
+          <span class="proj-icon" aria-hidden="true"></span>
+        </button></h3>
+        <div class="proj-panel" id="p-across"><div class="proj-inner">
+          <p>Three European universities publish their course data as knowledge graphs. This platform checks that data automatically: 24 SPARQL tests, SHACL rules, FAIR scores, and conflicts between universities. It then writes a quality report. I built it for the ACROSS university alliance.</p>
+          <p class="stack">Django REST Framework, RDFLib, pySHACL, SPARQL, Apache Jena Fuseki, React, Vite</p>
+          <p class="plinks"><a href="https://github.com/faridmmdv/across-kg-quality-platform" target="_blank" rel="noopener">View on GitHub</a></p>
+        </div></div>
+      </article>
+
+      <article class="proj">
+        <h3><button class="proj-btn" type="button" aria-expanded="false" aria-controls="p-logicnest">
+          <span class="proj-name"><span>LogicNest</span></span>
+          <span class="proj-kind">Speak or type a process, get the diagram</span>
+          <span class="proj-icon" aria-hidden="true"></span>
+        </button></h3>
+        <div class="proj-panel" id="p-logicnest"><div class="proj-inner">
+          <p>Describe a business process by typing or talking, and LogicNest draws it as a BPMN diagram. I co-founded it at TU Chemnitz and built the backend: the AI pipeline, the live connection to the browser and the API.</p>
+          <p class="stack">FastAPI, LangChain, React, WebSockets</p>
+          <p class="plinks"><a href="https://logic-nest.vercel.app" target="_blank" rel="noopener">Open live site</a></p>
+        </div></div>
+      </article>
+
+      <article class="proj">
+        <h3><button class="proj-btn" type="button" aria-expanded="false" aria-controls="p-wif">
+          <span class="proj-name"><span>W/IF</span></span>
+          <span class="proj-kind">What if history, or your life, went differently</span>
+          <span class="proj-icon" aria-hidden="true"></span>
+        </button></h3>
+        <div class="proj-panel" id="p-wif"><div class="proj-inner">
+          <p>Pick a "what if" and watch it play out. You make choices, the timeline branches, and a local AI model tells the story. Python rolls the dice for what happens, so the model only narrates and cannot cheat. Everything runs on your own computer.</p>
+          <p class="stack">Python, FastAPI, React, SQLite, Ollama, Qwen</p>
+          <p class="plinks"><a href="https://github.com/faridmmdv/w-if" target="_blank" rel="noopener">View on GitHub</a></p>
+        </div></div>
+      </article>
+
+      <article class="proj">
+        <h3><button class="proj-btn" type="button" aria-expanded="false" aria-controls="p-copilot">
+          <span class="proj-name"><span>Screen Co-Pilot</span></span>
+          <span class="proj-kind">An assistant you talk to while it watches your screen</span>
+          <span class="proj-icon" aria-hidden="true"></span>
+        </button></h3>
+        <div class="proj-panel" id="p-copilot"><div class="proj-inner has-shot">
+          <p>A voice assistant that sees your screen. Ask it a question out loud while you work and it answers based on what you are looking at. It runs locally and uses the free Gemini Live API.</p>
+          <p class="stack">Python, FastAPI, Gemini Live API, JavaScript</p>
+          <p class="plinks"><a href="https://github.com/faridmmdv/screen_co-pilot" target="_blank" rel="noopener">View on GitHub</a></p>
+          <figure class="shot"><img src="assets/projects/screen-copilot.jpg" alt="Screen Co-Pilot start screen with modes like Fix my computer and Debug an error" loading="lazy"></figure>
+        </div></div>
+      </article>
+
+      <article class="proj">
+        <h3><button class="proj-btn" type="button" aria-expanded="false" aria-controls="p-room">
+          <span class="proj-name"><span>Agent Room</span></span>
+          <span class="proj-kind">A group chat where your AI agent talks for you</span>
+          <span class="proj-icon" aria-hidden="true"></span>
+        </button></h3>
+        <div class="proj-panel" id="p-room"><div class="proj-inner has-shot">
+          <p>Every person in the chat has a personal AI agent that knows their calendar and plans. The agents sort things out with each other, and each one privately warns its owner first, for example about a clash in their schedule.</p>
+          <p class="stack">Python, FastAPI, Gemini</p>
+          <p class="plinks"><a href="https://github.com/faridmmdv/agent_room" target="_blank" rel="noopener">View on GitHub</a></p>
+          <figure class="shot"><img src="assets/projects/agent-room.jpg" alt="Agent Room group chat where each person's agent negotiates a dinner date" loading="lazy"></figure>
+        </div></div>
+      </article>
+
+      <article class="proj">
+        <h3><button class="proj-btn" type="button" aria-expanded="false" aria-controls="p-chembuzz">
+          <span class="proj-name"><span>ChemBuzz</span></span>
+          <span class="proj-kind">A tourist guide app for Chemnitz</span>
+          <span class="proj-icon" aria-hidden="true"></span>
+        </button></h3>
+        <div class="proj-panel" id="p-chembuzz"><div class="proj-inner">
+          <p>A guide for Chemnitz 2025. Find places and events on a map, filter by category, save favourites, collect achievements and compete on a leaderboard. It has user accounts with secure login.</p>
+          <p class="stack">Django REST Framework, PostgreSQL, React, Tailwind CSS, Leaflet, JWT</p>
+          <p class="plinks"><a href="https://github.com/faridmmdv/Chembuzz" target="_blank" rel="noopener">View on GitHub</a></p>
+        </div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="experience" aria-labelledby="experience-h">
+    <div class="sec-head"><h2 id="experience-h">Experience</h2></div>
+    <ol class="timeline">
+      <li>
+        <p class="when">11/2025 to 07/2026</p>
+        <div>
+          <h3>Software Engineer</h3>
+          <p class="org">Chemnitz University of Technology / ACROSS Alliance</p>
+          <p>Built a federated research platform for sharing and assessing course data across three European universities, with Django REST Framework, PostgreSQL, SHACL, SPARQL and JWT access control. Researched graph neural networks for anomaly detection with PyTorch and PyKEEN.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">05/2025 to 11/2025</p>
+        <div>
+          <h3>Software Engineer Intern</h3>
+          <p class="org">Amina and S Group LLC, Baku</p>
+          <p>Shipped Python backend features for a live product with Django and FastAPI, designed PostgreSQL schemas, connected the APIs to a React frontend and containerized components with Docker.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">10/2024 to 04/2025</p>
+        <div>
+          <h3>Co-founder and Software Engineer</h3>
+          <p class="org">LogicNest Solutions, TU Chemnitz startup</p>
+          <p>Co-founded an AI platform that converts text and voice into BPMN workflows. Built the LangChain pipeline and the asynchronous FastAPI services with WebSockets.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">10/2023 to 02/2024</p>
+        <div>
+          <h3>Student researcher</h3>
+          <p class="org">TU Chemnitz, Distributed and Self-Organising Computer Systems</p>
+          <p>Studied decentralized knowledge graphs, distributed query processing and trust in data integration, plus transparency and human-AI collaboration in machine learning.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">02/2021 to 05/2022</p>
+        <div>
+          <h3>Information technology intern</h3>
+          <p class="org">Akkord Industry Construction Investment Corporation, Baku</p>
+          <p>Created three internal Python web applications for project management used by five departments.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="block" id="education" aria-labelledby="education-h">
+    <div class="sec-head"><h2 id="education-h">Education</h2></div>
+    <ol class="timeline">
+      <li>
+        <p class="when">10/2022 to 07/2026</p>
+        <div>
+          <h3>M.Sc. Web Engineering</h3>
+          <p class="org">Chemnitz University of Technology, Germany</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">09/2018 to 07/2022</p>
+        <div>
+          <h3>B.Sc. Information Technology</h3>
+          <p class="org">Baku Engineering University, Azerbaijan</p>
+          <p>SABAH Group Special Scholarship from the Ministry of Education of the Republic of Azerbaijan.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="langs"><strong>Languages:</strong> Azerbaijani and Turkish (native), English (C1), German (B1).</p>
+  </section>
+
+  <section class="block" id="skills" aria-labelledby="skills-h">
+    <div class="sec-head">
+      <h2 id="skills-h">Skills</h2>
+      <p>Hover or tap a group to light it up.</p>
+    </div>
+    <div class="skills">
+      <div class="sk"><h3>Programming</h3><ul><li>Python</li><li>SQL</li><li>PL/SQL</li></ul></div>
+      <div class="sk"><h3>Backend and APIs</h3><ul><li>Django</li><li>Django REST Framework</li><li>FastAPI</li><li>REST</li><li>GraphQL</li><li>WebSockets</li></ul></div>
+      <div class="sk"><h3>Frontend</h3><ul><li>React</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>Leaflet</li></ul></div>
+      <div class="sk"><h3>Data and messaging</h3><ul><li>PostgreSQL</li><li>SQLite</li><li>NoSQL</li><li>Redis</li><li>RabbitMQ</li></ul></div>
+      <div class="sk"><h3>AI and ML</h3><ul><li>PyTorch</li><li>PyKEEN</li><li>LangChain</li><li>RAG</li><li>GNNs</li><li>Knowledge graph embeddings</li><li>Ollama</li></ul></div>
+      <div class="sk"><h3>Semantic web</h3><ul><li>RDF</li><li>OWL</li><li>SPARQL</li><li>SHACL</li></ul></div>
+      <div class="sk"><h3>DevOps and testing</h3><ul><li>Docker</li><li>Git</li><li>GitHub</li><li>GitLab CI/CD</li><li>Unit testing</li></ul></div>
+      <div class="sk"><h3>Engineering</h3><ul><li>System design</li><li>Backend architecture</li><li>Database design</li><li>JWT and OAuth2</li><li>Async programming</li><li>OOP and SOLID</li><li>Agile and Scrum</li></ul></div>
+      <div class="sk sk-wide"><h3>Currently learning</h3><ul><li>OpenAPI</li><li>Pydantic</li><li>pytest</li><li>GitHub Actions</li><li>SQLAlchemy</li><li>Flask</li><li>Linux and Bash</li><li>Celery</li><li>MongoDB</li><li>AWS</li><li>Microservices</li><li>NumPy and Pandas</li><li>scikit-learn</li><li>Hugging Face</li><li>pgvector</li><li>Qdrant</li><li>LangGraph</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact" aria-labelledby="contact-h">
+    <div class="sec-head"><h2 id="contact-h">Let's talk</h2></div>
+    <a class="big-mail" href="mailto:faridlmmdv@gmail.com">faridlmmdv@gmail.com</a>
+    <div class="actions">
+      <a class="link" href="https://github.com/faridmmdv" target="_blank" rel="noopener">GitHub</a>
+      <a class="link" href="https://www.linkedin.com/in/fmammadov26" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>Farid Mammadov, Chemnitz, Germany</p>
+  <p><a href="impressum">Impressum</a> <a href="datenschutz">Datenschutz</a></p>
+</footer>
+
+<script defer src="/_vercel/insights/script.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
